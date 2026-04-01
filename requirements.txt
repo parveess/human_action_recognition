@@ -1,0 +1,11 @@
+torch
+torchvision
+pytorchvideo
+mediapipe
+opencv-python
+numpy
+matplotlib
+tqdm
+grad-cam
+scipy
+pandas
